@@ -23,7 +23,12 @@ I strongly believe that **great architects never stop coding.**
 
 **Built with:** React, TypeScript, Vite, Tailwind CSS, MediaPipe, ffmpeg.wasm
 
-🔗 [Free 16:9 to 9:16 video converter](https://ninesixteenai.com/16-9-to-9-16-converter/)
+**Try the tools:**
+
+- 🔗 [Free 16:9 to 9:16 video converter](https://ninesixteenai.com/16-9-to-9-16-converter/)
+- 🔗 [Crop a video to 9:16, 4:5 or 1:1](https://ninesixteenai.com/crop-video/)
+- 🔗 [Add a voiceover to a video](https://ninesixteenai.com/add-voiceover-to-video/)
+- 🔗 [Split a video into parts](https://ninesixteenai.com/split-video-into-parts/)
 
 ### 💳 EMV QR Hub: tools for EMVCo QR payment development
 
